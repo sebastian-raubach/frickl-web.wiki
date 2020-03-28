@@ -26,9 +26,10 @@ In that case, these instructions will cover everything from setting up the requi
 2. Clone both [frickl-web](https://github.com/sebastian-raubach/frickl-web) and [frickl-web-server](https://github.com/sebastian-raubach/frickl-web-server) onto your machine.
 3. Configure Frickl Server
     1. Rename `build.template.properties` to `build.properties`.
-    2. Set Tomcat properties using the Tomcat username and password chosen earlier.
-    3. Set MySQL properties using the MySQL username and password chosen earlier.
-    4. Set `base.path` to the directory containing your images.
+    2. Rename `config.template.properties` to `config.properties`.
+    3. Set Tomcat properties using the Tomcat username and password chosen earlier.
+    4. Set MySQL properties using the MySQL username and password chosen earlier.
+    5. Set `base.path` to the directory containing your images.
 4. Configure Frickl
     1. Create a `.env` file in the root of the frickl-web folder.
     2. Add `VUE_APP_BASE_URL=/frickl/api/` to the file. `frickl` should reflect whatever you chose as the `deploy.name` in the `build.properties` of the previous step.
