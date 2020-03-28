@@ -12,7 +12,7 @@ There are two different options when it comes to running Frickl yourself.
 ### Docker Image
 Option 1 requires the least amount of configuration and it's the option I would recommend. I actually run the Docker image of Frickl on a Raspberry Pi 4 myself. All you need is a machine that has [Docker](https://www.docker.com/) installed. Most Linux distributions will have this available in their software sources. There are detailed installation instructions available on the [Docker website](https://docs.docker.com/install/) for Linux, Windows and MacOS.
 
-For instructions on how to use the Docker image and making the setup even easier using docker-compose, please check out the [dedicated GitHub repository](https://github.com/sebastian-raubach/frickl-docker).
+For instructions on how to use the Docker image and making the setup even easier using docker-compose, please check out the [`/docker`](https://github.com/sebastian-raubach/frickl-web/tree/master/docker) subfolder.
 
 ### Build and run
 Option 2 is for people who either can't or won't use Docker or who already have MySQL and Tomcat running on a machine anyway.
